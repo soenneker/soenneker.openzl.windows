@@ -2,4 +2,4 @@ Upstream: https://github.com/facebook/openzl.git
 Commit: 3cb9dd595836f12a6f8392c8383914ff1ecc45ee
 Runtime: win-x64
 Version: 0.3.0
-SHA256 (openzl.dll): 958c21255ab0e3d310e9a16f902d4972c49010aebb189a495cafe5a32bb2585d
+SHA256 (openzl.dll): 8566e5f011fd3a78bfe03e46d24fa829c70306d8585959975c6b41516d805c75
